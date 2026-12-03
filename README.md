@@ -2,7 +2,7 @@
 
 **Business Analyst · PMO & IT Governance · Software Testing**
 
-I turn finance and HR workflows into requirements, acceptance criteria and test scenarios. My domain experience covers payroll, contractor payment approvals, cost centres, budgets and profitability reporting. Based in Bursa, Türkiye, I’m open to relocating to Amsterdam or Rotterdam for a Business Analyst role.
+I turn finance and HR workflows into requirements, acceptance criteria and test scenarios. My domain experience covers payroll, contractor payment approvals, cost centres, budgets and profitability reporting. I’m based in Bursa, Türkiye.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/yusuf-yal%C3%A7in/)
 
@@ -29,7 +29,7 @@ I use Claude Code for AI-assisted development on my personal projects.
 
 **İş Analisti · PMO ve BT Yönetişimi · Yazılım Testi**
 
-Finans ve İK süreçlerini gereksinimlere, kabul kriterlerine ve test senaryolarına dönüştürüyorum. Bordro, hakediş onayları, masraf merkezleri, bütçe ve kârlılık raporlaması alanlarında çalışıyorum. Bursa’da yaşıyorum. İş analisti olarak Amsterdam veya Rotterdam’a taşınmaya açığım.
+Finans ve İK süreçlerini gereksinimlere, kabul kriterlerine ve test senaryolarına dönüştürüyorum. Bordro, hakediş onayları, masraf merkezleri, bütçe ve kârlılık raporlaması alanlarında çalışıyorum. Bursa’da yaşıyorum.
 
 Kişisel projelerimde Claude Code ile yapay zekâ destekli geliştirme yapıyorum.
 
