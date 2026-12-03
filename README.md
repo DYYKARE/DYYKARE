@@ -10,7 +10,7 @@ I turn finance and HR workflows into requirements, acceptance criteria and test 
 
 ## Selected projects
 
-I use Claude Code for AI-assisted development on my personal projects.
+I work with Claude Code, ChatGPT, Gemini and Google AI Studio to draft acceptance criteria from business rules, identify edge cases, and develop and review React Native and TypeScript code.
 
 | Project | Focus | Technology |
 | --- | --- | --- |
@@ -31,7 +31,7 @@ I use Claude Code for AI-assisted development on my personal projects.
 
 Finans ve İK süreçlerini gereksinimlere, kabul kriterlerine ve test senaryolarına dönüştürüyorum. Bordro, hakediş onayları, masraf merkezleri, bütçe ve kârlılık raporlaması alanlarında çalışıyorum. Bursa’da yaşıyorum.
 
-Kişisel projelerimde Claude Code ile yapay zekâ destekli geliştirme yapıyorum.
+Claude Code, ChatGPT, Gemini ve Google AI Studio ile iş kurallarından kabul kriterleri çıkarıyor, uç durumları belirliyor, React Native ve TypeScript kodu geliştirip gözden geçiriyorum.
 
 | Proje | Kapsam | Teknoloji |
 | --- | --- | --- |
