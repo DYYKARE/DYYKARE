@@ -6,6 +6,8 @@ I turn finance and HR workflows into requirements, acceptance criteria and test 
 
 [Connect on LinkedIn](https://www.linkedin.com/in/yusuf-yal%C3%A7in/)
 
+[Business analysis case study · Payroll requirements and acceptance tests](payroll-case-study.md)
+
 ## Selected projects
 
 I use Claude Code for AI-assisted development on my personal projects.
@@ -36,6 +38,8 @@ Kişisel projelerimde Claude Code ile yapay zekâ destekli geliştirme yapıyoru
 | Hegemon | Çevrimdışı, sıra tabanlı strateji oyunu. Açık depoda oyun kuralları ve otomatik uçtan uca testler yer alıyor. Google Play yayın sürecinde. Yukarıdaki görseller dünya haritasını ve ekonomi ekranını gösteriyor. | React, TypeScript, Capacitor, Playwright |
 | Papirus | Google Play kapalı testindeki mobil kütüphane uygulaması. | React Native, Supabase |
 | Akıncı: Yol Savaşı | Geliştirme aşamasındaki mobil oyun. | Unity 6 |
+
+[İş analizi vakası · Bordro gereksinimleri ve kabul testleri](payroll-case-study.md)
 
 [LinkedIn’de bağlantı kur](https://www.linkedin.com/in/yusuf-yal%C3%A7in/)
 
