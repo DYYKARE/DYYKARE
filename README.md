@@ -1,16 +1,42 @@
-## Hi there 👋
+# Yusuf Yalçın
 
-<!--
-**DYYKARE/DYYKARE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Business Analyst · PMO & IT Governance · Software Testing**
 
-Here are some ideas to get you started:
+I turn finance and HR workflows into requirements, acceptance criteria and test scenarios. My domain experience covers payroll, contractor payment approvals, cost centres, budgets and profitability reporting. Based in Bursa, Türkiye, I’m open to relocating to Amsterdam or Rotterdam for a Business Analyst role.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Connect on LinkedIn](https://www.linkedin.com/in/yusuf-yal%C3%A7in/)
+
+## Selected projects
+
+I use Claude Code for AI-assisted development on my personal projects.
+
+| Project | Focus | Technology |
+| --- | --- | --- |
+| [Hegemon](https://github.com/DYYKARE/hegemon) | Offline turn-based strategy game. The public repository includes [game rules](https://github.com/DYYKARE/hegemon/blob/main/docs/oyun-mantigi.md) and [automated end-to-end tests](https://github.com/DYYKARE/hegemon/blob/main/.github/workflows/playwright.yml). In the Google Play release process. | React, TypeScript, Capacitor, Playwright |
+| Papirus | Mobile library app in Google Play closed testing. | React Native, Supabase |
+| Akıncı: Yol Savaşı | Mobile game in development. | Unity 6 |
+
+### Hegemon in play
+
+| World map | Economy |
+| --- | --- |
+| ![World map in Hegemon](https://raw.githubusercontent.com/DYYKARE/hegemon/37a6f06d6565669ef7840f658379943a8fbbd818/store-assets/ekran-goruntuleri/1-harita.png) | ![Economy screen in Hegemon](https://raw.githubusercontent.com/DYYKARE/hegemon/37a6f06d6565669ef7840f658379943a8fbbd818/store-assets/ekran-goruntuleri/3-ekonomi.png) |
+
+<details>
+<summary>Türkçe</summary>
+
+**İş Analisti · PMO ve BT Yönetişimi · Yazılım Testi**
+
+Finans ve İK süreçlerini gereksinimlere, kabul kriterlerine ve test senaryolarına dönüştürüyorum. Bordro, hakediş onayları, masraf merkezleri, bütçe ve kârlılık raporlaması alanlarında çalışıyorum. Bursa’da yaşıyorum. İş analisti olarak Amsterdam veya Rotterdam’a taşınmaya açığım.
+
+Kişisel projelerimde Claude Code ile yapay zekâ destekli geliştirme yapıyorum.
+
+| Proje | Kapsam | Teknoloji |
+| --- | --- | --- |
+| Hegemon | Çevrimdışı, sıra tabanlı strateji oyunu. Açık depoda oyun kuralları ve otomatik uçtan uca testler yer alıyor. Google Play yayın sürecinde. Yukarıdaki görseller dünya haritasını ve ekonomi ekranını gösteriyor. | React, TypeScript, Capacitor, Playwright |
+| Papirus | Google Play kapalı testindeki mobil kütüphane uygulaması. | React Native, Supabase |
+| Akıncı: Yol Savaşı | Geliştirme aşamasındaki mobil oyun. | Unity 6 |
+
+[LinkedIn’de bağlantı kur](https://www.linkedin.com/in/yusuf-yal%C3%A7in/)
+
+</details>
