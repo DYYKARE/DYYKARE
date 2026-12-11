@@ -6,7 +6,7 @@ I turn finance and HR workflows into requirements, acceptance criteria and test 
 
 [Connect on LinkedIn](https://www.linkedin.com/in/yusuf-yal%C3%A7in/)
 
-[Business analysis case study · Payroll requirements and acceptance tests](payroll-case-study.md)
+[Business analysis case study · Payroll requirements and acceptance tests](https://github.com/DYYKARE/payroll-requirements-case-study)
 
 ## Selected projects
 
@@ -39,7 +39,7 @@ Claude Code, ChatGPT, Gemini ve Google AI Studio ile iş kurallarından kabul kr
 | Papirus | Google Play kapalı testindeki mobil kütüphane uygulaması. | React Native, Supabase |
 | Akıncı: Yol Savaşı | Geliştirme aşamasındaki mobil oyun. | Unity 6 |
 
-[İş analizi vakası · Bordro gereksinimleri ve kabul testleri](payroll-case-study.md)
+[İş analizi vakası · Bordro gereksinimleri ve kabul testleri](https://github.com/DYYKARE/payroll-requirements-case-study)
 
 [LinkedIn’de bağlantı kur](https://www.linkedin.com/in/yusuf-yal%C3%A7in/)
 
